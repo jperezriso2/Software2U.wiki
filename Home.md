@@ -8,8 +8,6 @@
 
 **Horarios**: [Horarios](https://sites.google.com/site/software2uiso/horarios) 
 
-**Atención al cliente**: [Atención al cliente](https://sites.google.com/site/software2uiso/atencion-al-cliente)
-
 **Proyecto eLibrary**: [eLibrary](https://sites.google.com/site/software2uiso/nuestros-proyectos/eLibrary)
 
 -Petición de desarrollo del sistema: [Petición de desarrollo del sistema](https://sites.google.com/site/software2uiso/nuestros-proyectos/peticion-de-desarrollo-del-sistema)
