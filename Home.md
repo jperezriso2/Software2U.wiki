@@ -1,6 +1,6 @@
 ##**¡Bienvenido a la wiki del proyecto eLibrary de Software2U!**
 
-Enlace a nuestro Google Site: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
+**Enlace a nuestro Google Site**: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
 
 **Información sobre la empresa**: [Información sobre la empresa](https://sites.google.com/site/software2uiso/home/informacion-sobre-la-empresa)
 
