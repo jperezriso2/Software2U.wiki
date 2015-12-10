@@ -14,6 +14,8 @@
 
 -Requisitos funcionales y no funcionales: [Requisitos](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/requisitos-funcionales-y-no-funcionales)
 
+-Desarrollo del producto: [Desarrollo del producto](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/eLibrary)
+
 -Actas de las reuniones: [Actas](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/actas-de-las-reuniones)
 
 
