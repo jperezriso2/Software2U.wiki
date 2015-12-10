@@ -2,7 +2,7 @@
 
 Enlace a nuestro Google Site: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
 
-Información sobre la empresa: [Información sobre la empresa](https://sites.google.com/site/software2uiso/home/informacion-sobre-la-empresa)
+**Información sobre la empresa**: [Información sobre la empresa](https://sites.google.com/site/software2uiso/home/informacion-sobre-la-empresa)
 
 Personal: [Personal] (https://sites.google.com/site/software2uiso/home/personal)
 
@@ -14,7 +14,7 @@ Horarios: [Horarios](https://sites.google.com/site/software2uiso/horarios)
 
 Atención al cliente: [Atención al cliente](https://sites.google.com/site/software2uiso/atencion-al-cliente)
 
-Nuestros proyectos: [Nuestros proyectos](https://sites.google.com/site/software2uiso/nuestros-proyectos)
+**Nuestros proyectos**: [Nuestros proyectos](https://sites.google.com/site/software2uiso/nuestros-proyectos)
 
 Proyecto eLibrary: [eLibrary](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca)
 
@@ -25,3 +25,6 @@ Requisitos funcionales y no funcionales: [Requisitos](https://sites.google.com/s
 Actas de las reuniones: [Actas](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/actas-de-las-reuniones)
 
 Otros proyectos: [Otros proyectos](https://sites.google.com/site/software2uiso/otros-proyectos)
+
+**Procesos de Software2U**: [Procesos](https://sites.google.com/site/software2uiso/procesos)
+
