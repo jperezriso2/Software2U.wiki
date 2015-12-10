@@ -12,7 +12,7 @@
 
 -Petición de desarrollo del sistema: [Petición de desarrollo del sistema](https://drive.google.com/open?id=0B2s8SSI3aWkWdHBWZjZOcVhyZWc)
 
--Requisitos funcionales y no funcionales: [Requisitos](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/requisitos-funcionales-y-no-funcionales)
+-Requisitos funcionales y no funcionales: [Requisitos](https://drive.google.com/open?id=0B2s8SSI3aWkWdy1JdmxNdTh2UE0)
 
 -Desarrollo del producto: [Desarrollo del producto](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/eLibrary)
 
