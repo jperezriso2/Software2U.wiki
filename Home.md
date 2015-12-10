@@ -1,6 +1,6 @@
 ¡Bienvenido a la wiki de Software2U!
 
-Dirección de Google Site: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
+Enlace a nuestro Google Site: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
 
 Información sobre la empresa: [Información sobre la empresa](https://sites.google.com/site/software2uiso/home/informacion-sobre-la-empresa)
 
