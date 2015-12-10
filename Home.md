@@ -16,7 +16,7 @@ Enlace a nuestro Google Site: [Google Site Software2U](https://sites.google.com/
 
 **Nuestros proyectos**: [Nuestros proyectos](https://sites.google.com/site/software2uiso/nuestros-proyectos)
 
--Proyecto eLibrary: [eLibrary](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca)
+-Proyecto eLibrary: [eLibrary](https://sites.google.com/site/software2uiso/nuestros-proyectos/eLibrary)
 
 -Petición de desarrollo del sistema: [Petición de desarrollo del sistema](https://sites.google.com/site/software2uiso/nuestros-proyectos/peticion-de-desarrollo-del-sistema)
 
