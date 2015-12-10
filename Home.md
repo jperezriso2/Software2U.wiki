@@ -14,7 +14,7 @@
 
 -Requisitos funcionales y no funcionales: [Requisitos](https://drive.google.com/open?id=0B2s8SSI3aWkWdy1JdmxNdTh2UE0)
 
--Desarrollo del producto: [Desarrollo del producto](https://sites.google.com/site/software2uiso/nuestros-proyectos/biblioteca/eLibrary)
+-PUD aplicado al desarrollo de eLibrary: [PUD](https://drive.google.com/drive/folders/0B3Q3Z7br0mpucHRtNWdxQkllREU)
 
 -Actas de las reuniones: [Actas](https://drive.google.com/drive/folders/0B3Q3Z7br0mpua0xZMHFMUE5XWUE)
 
