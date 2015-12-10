@@ -2,6 +2,8 @@
 
 **Enlace a nuestro Google Site**: [Google Site Software2U](https://sites.google.com/site/software2uiso/)
 
+**Enlace a nuestro Google Groups**: [Google Groups Software2U](https://groups.google.com/forum/?hl=es#!forum/software2u)
+
 **Información sobre la empresa**: [Información sobre la empresa](https://sites.google.com/site/software2uiso/home/informacion-sobre-la-empresa)
 
 -Personal: [Personal] (https://sites.google.com/site/software2uiso/home/personal)
