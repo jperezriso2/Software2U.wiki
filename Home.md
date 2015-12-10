@@ -38,3 +38,6 @@ Modelo de Calidad: [Calidad](https://sites.google.com/site/software2uiso/calidad
 
 Modelo de madurez y evaluación: [Madurez y evaluación](https://sites.google.com/site/software2uiso/evaluacion-de-madurez)
 
+Plan de Gestión de la Configuración: [CM](https://sites.google.com/site/software2uiso/home/plan-de-gestion-de-la-configuracion)
+
+**Contactar con nosotros**: [Contacto](https://sites.google.com/site/software2uiso/contacto)
